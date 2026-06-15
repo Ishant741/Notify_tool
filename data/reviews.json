@@ -1,0 +1,681 @@
+[
+  {
+    "timestamp": "2026-06-02T15:16:51.486602",
+    "input_copy": "Fake Wife: A Must-See for 18-25s!\nJoin the fun and get swept up in Fake Wife's revenge comedy. \ud83c\udfad\ud83d\udc83\n Watch Now\n",
+    "analysis": "{ \"notification\": {\n    \"CTR Potential Score\": 30,\n    \"Strengths\": [\n        \"Use of emojis to enhance visual appeal\",\n        \"Clear call-to-action (CTA) 'Watch Now'\"\n    ],\n    \"Weaknesses\": [\n        \"Lacks specific details about the content or platform\",\n        \"Does not include a clear link or button for CTA\"\n    ],\n    \"Suggested Improvements\": [\n        \"Add a direct link to the video or show on the notification\",\n        \"Include more detailed information about the comedy, such as genre and plot summary\",\n        \"Use more engaging visuals in place of emojis if possible\"\n    ]\n} }"
+  },
+  {
+    "timestamp": "2026-06-02T16:06:18.621994",
+    "input_copy": "\ud83d\udd25 Fake Wife: Revenge Unleashed! \ud83d\udca5\nEpisode starts now. Watch it before it's too late \ud83d\udd52",
+    "heuristic_scores": {
+      "overall_score": 6.1,
+      "predicted_ctr": 2.9,
+      "performance_band": "Good",
+      "confidence": "Medium",
+      "comparison": "+44% Better Than Average",
+      "breakdown": {
+        "Curiosity Score": 5.0,
+        "Emotion Score": 5.0,
+        "Urgency Score": 5.6,
+        "CTA Score": 7.1,
+        "Clarity Score": 8.0
+      },
+      "notification_type": "Urgency Driven"
+    },
+    "llm_review": {
+      "strengths": [
+        "Engaging and attention-grabbing headline",
+        "Clear call to action (CTA) for immediate engagement",
+        "Use of urgency with a countdown timer"
+      ],
+      "weaknesses": [
+        "Overly provocative language that may be seen as offensive or inappropriate by some audiences",
+        "Lack of clear value proposition beyond the CTA",
+        "Potential for misleading content given its title"
+      ],
+      "suggested_improvements": [
+        "Clarify the nature and context of the content to avoid misunderstandings",
+        "Provide a brief preview of what viewers can expect in terms of entertainment or information",
+        "Consider adding a disclaimer about the content type"
+      ],
+      "issue_impact_fix": [
+        {
+          "issue": "Potential for misleading content due to the provocative title",
+          "impact": "Negative perception among users and potential legal issues",
+          "fix": "Include a clear description of the content in the notification body, including any disclaimers or warnings"
+        },
+        {
+          "issue": "Overly aggressive language that may offend some audiences",
+          "impact": "Damage to brand reputation and loss of user trust",
+          "fix": "Use more neutral language while maintaining urgency, possibly by changing the tone slightly without altering the CTA"
+        }
+      ],
+      "improved_version": {
+        "title": "\ud83d\udd25 Fake Wife: A Dark Comedy Series Unleashed! \ud83d\udca5",
+        "body": "Experience a dark comedy series that delves into the world of revenge and manipulation. Watch now to avoid missing out o",
+        "cta": "Watch Now"
+      },
+      "notification_type": "Promotional"
+    }
+  },
+  {
+    "timestamp": "2026-06-02T16:08:45.613443",
+    "input_copy": "\ud83d\ude33 She became his wife... but it's all a lie!\nOne secret can change everything. Watch Fake Wife now.\n",
+    "heuristic_scores": {
+      "overall_score": 6.1,
+      "predicted_ctr": 2.9,
+      "performance_band": "Good",
+      "confidence": "Medium",
+      "comparison": "+45% Better Than Average",
+      "breakdown": {
+        "Curiosity Score": 5.8,
+        "Emotion Score": 5.0,
+        "Urgency Score": 5.6,
+        "CTA Score": 6.3,
+        "Clarity Score": 8.0
+      },
+      "notification_type": "Curiosity Driven"
+    },
+    "llm_review": {
+      "strengths": [
+        "Captures attention with unexpected twist",
+        "Emotional appeal for human interest stories"
+      ],
+      "weaknesses": [
+        "Potential copyright issues if not verified as real story",
+        "Lack of clear call to action (CTA)"
+      ],
+      "suggested_improvements": [
+        "Clearly state that the content is a fictional story",
+        "Include a CTA like 'Watch Now' with more details about the show or movie",
+        "Ensure compliance with copyright and legal standards"
+      ],
+      "issue_impact_fix": [
+        {
+          "issue": "Potential misleading information to viewers",
+          "impact": "Negative perception of platform by users who feel deceived",
+          "fix": "Clearly label content as fiction, provide more context about the type of story (e.g., thriller, mystery)"
+        }
+      ],
+      "improved_version": {
+        "title": "Watch Fake Wife: A Suspenseful Story",
+        "body": "She became his wife... but it's all a lie! One secret can change everything. Watch this suspenseful and emotional fake s",
+        "cta": "Watch Now"
+      },
+      "notification_type": "Suspenseful and Emotional"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T11:43:03.085388",
+    "input_copy": "Title: Dhurandhar Sniper: Action Unleashed!\nBody: Get First Look at Dhurandhar Sniper - Crime Thriller! StartNow\nCta button: Watch Now",
+    "heuristic_scores": {
+      "overall_score": 6.1,
+      "predicted_ctr": 3.3,
+      "performance_band": "Excellent",
+      "confidence": "High",
+      "comparison": "+63% Better Than Average",
+      "breakdown": {
+        "Curiosity Score": 5.0,
+        "Emotion Score": 5.0,
+        "Urgency Score": 5.6,
+        "CTA Score": 7.1,
+        "Clarity Score": 8.0
+      },
+      "notification_type": "Urgency Driven"
+    },
+    "llm_review": {
+      "strengths": [
+        "Attractive title and engaging body text",
+        "Clear call-to-action (CTA) button",
+        "Promotional of a new crime thriller movie"
+      ],
+      "weaknesses": [
+        "Lacks specific details about the movie or release date",
+        "Could benefit from more interactive elements like video clips or trailers"
+      ],
+      "suggested_improvements": [
+        "Include a trailer link within the push notification body for users to watch the full preview",
+        "Add a deadline for early access, e.g., 'Limited time offer: Watch Now'"
+      ],
+      "issue_impact_fix": [
+        {
+          "issue": "Lack of specific details",
+          "impact": "Potential confusion among users about when and how they can view the movie",
+          "fix": "Include a link to a dedicated page with more information, including release date and trailer"
+        }
+      ],
+      "improved_version": {
+        "title": "Dhurandhar Sniper: Action Unleashed!",
+        "body": "Get First Look at Dhurandhar Sniper - Crime Thriller! Watch Now (Limited Time Offer)",
+        "cta": "Watch Now (click to view trailer)"
+      },
+      "notification_type": "Launch Announcement"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T11:46:18.746748",
+    "input_copy": "Dhurandhar Sniper: Action Unleashed!\nGet First Look at Dhurandhar Sniper - Crime Thriller! StartNow\nWatch Now",
+    "heuristic_scores": {
+      "overall_score": 6.1,
+      "predicted_ctr": 2.9,
+      "performance_band": "Good",
+      "confidence": "Medium",
+      "comparison": "+44% Better Than Average",
+      "breakdown": {
+        "Curiosity Score": 5.0,
+        "Emotion Score": 5.0,
+        "Urgency Score": 5.6,
+        "CTA Score": 7.1,
+        "Clarity Score": 8.0
+      },
+      "notification_type": "Urgency Driven"
+    },
+    "llm_review": {
+      "strengths": [
+        "Clear and concise title",
+        "Direct call to action (CTA)",
+        "Specific product information"
+      ],
+      "weaknesses": [
+        "Lack of unique value proposition beyond the genre description",
+        "Generic CTA that could be improved for better engagement"
+      ],
+      "suggested_improvements": [
+        "Use more specific details about the product, such as special features or exclusive content",
+        "Enhance the CTA to make it more compelling and personalized"
+      ],
+      "issue_impact_fix": [
+        {
+          "issue": "Lack of unique value proposition",
+          "impact": "Potential loss in customer engagement due to lack of differentiation from other crime thrillers",
+          "fix": "Include specific details about the product, such as exclusive content or special features"
+        },
+        {
+          "issue": "Generic CTA",
+          "impact": "Potential underperformance in driving clicks and conversions",
+          "fix": "Use a more personalized and engaging CTA that highlights unique aspects of the product"
+        }
+      ],
+      "improved_version": {
+        "title": "Dhurandhar Sniper: Action Unleashed! - Exclusive Interview w",
+        "body": "Get First Look at Dhurandhar Sniper, a Crime Thriller starring our exclusive interview with the lead actor. Watch Now an",
+        "cta": "Watch Now"
+      },
+      "notification_type": "Promotional"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T11:49:07.996709",
+    "input_copy": "Dhurandhar Sniper: Join the Conversation!\nEngage with Dhurandhar Sniper's Cast & Crew - Live Chat. Don'tMiss\nChat Now",
+    "heuristic_scores": {
+      "overall_score": 6.0,
+      "predicted_ctr": 2.8,
+      "performance_band": "Good",
+      "confidence": "Medium",
+      "comparison": "+42% Better Than Average",
+      "breakdown": {
+        "Curiosity Score": 5.0,
+        "Emotion Score": 5.0,
+        "Urgency Score": 5.6,
+        "CTA Score": 6.3,
+        "Clarity Score": 8.0
+      },
+      "notification_type": "Urgency Driven"
+    },
+    "llm_review": {
+      "strengths": [
+        "Encourages engagement with content creators",
+        "Provides a direct link to live chat"
+      ],
+      "weaknesses": [
+        "Lacks personalization for individual users"
+      ],
+      "suggested_improvements": [
+        "Add user preferences option in settings to personalize notifications",
+        "Implement AI to suggest relevant content based on user behavior and interests"
+      ],
+      "issue_impact_fix": [
+        {
+          "issue": "Users may miss important updates or events due to lack of personalization",
+          "impact": "Decreased relevance and engagement with the notification",
+          "fix": "Add a feature for users to customize their notifications, including preferences for content type and timing"
+        },
+        {
+          "issue": "Users might not see relevant information as they may not be interested in all types of content",
+          "impact": "Reduced user interaction with the platform",
+          "fix": "Implement AI algorithms that analyze user behavior to suggest personalized notifications, improving relevance"
+        }
+      ],
+      "improved_version": {
+        "title": "Join Dhurandhar Sniper's Live Chat - Personalized Updates!",
+        "body": "Stay updated on all the latest from Dhurandhar Sniper and his crew. Get personalized chat updates based on your interest",
+        "cta": "Chat Now"
+      },
+      "notification_type": "Promotional"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T11:50:22.407417",
+    "input_copy": "\ud83c\udfaf Dhurandhar Sniper is Live!\nChat directly with the cast & crew and get your questions answered. Don't miss this exclusive opportunity.\nCTA: Join Live Chat",
+    "heuristic_scores": {
+      "overall_score": 5.6,
+      "predicted_ctr": 2.7,
+      "performance_band": "Good",
+      "confidence": "Medium",
+      "comparison": "+37% Better Than Average",
+      "breakdown": {
+        "Curiosity Score": 5.0,
+        "Emotion Score": 5.0,
+        "Urgency Score": 4.8,
+        "CTA Score": 6.3,
+        "Clarity Score": 7.0
+      },
+      "notification_type": "Curiosity Driven"
+    },
+    "llm_review": {
+      "strengths": [
+        "Engages users in real-time",
+        "Provides direct interaction with content creators",
+        "Captures attention through exclusivity"
+      ],
+      "weaknesses": [
+        "Can overwhelm users if not managed properly",
+        "Requires immediate user action which may be challenging for some users"
+      ],
+      "suggested_improvements": [
+        "Implement a notification system that allows users to schedule their live chat participation",
+        "Offer incentives or reminders before the event to encourage engagement",
+        "Provide additional context or value in the notification body, such as details about what will happen during the chat"
+      ],
+      "issue_impact_fix": [
+        {
+          "issue": "User fatigue from constant notifications",
+          "impact": "Decreased user satisfaction and potential loss of users",
+          "fix": "Implement a system that allows users to customize their notification preferences, including frequency and type of live event notifications they receive"
+        },
+        {
+          "issue": "Ineffective engagement due to lack of urgency or value proposition in the notification body",
+          "impact": "Users may not see the importance of joining the live chat",
+          "fix": "Enhance the notification body with more compelling information, such as what users can expect from the event and how they will benefit from participating"
+        }
+      ],
+      "improved_version": {
+        "title": "Don't Miss Dhurandhar Sniper Live Event!",
+        "body": "Join us for an exclusive live chat where you can directly interact with the cast & crew of Dhurandhar Sniper. Ask your b",
+        "cta": "Chat Now"
+      },
+      "notification_type": "Live Event Notification"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T11:58:55.677517",
+    "input_copy": "\ud83c\udfaf Dhurandhar Sniper is Live!\nChat directly with the cast & crew and get your questions answered. Don't miss this exclusive opportunity.\nCTA: Join Live Chat",
+    "review": {
+      "overall_score": 4.5,
+      "predicted_ctr": 1.0,
+      "performance_band": "Average",
+      "confidence": "High",
+      "comparison": "-13% Below Average",
+      "dimensions": {
+        "curiosity": {
+          "score": 5.0,
+          "why": "The notification mentions a specific show 'Dhurandhar Sniper' which might not be widely known to all Kuku TV/Kuu FM users.",
+          "missing": "",
+          "improve": "Provide more context about the show or artist."
+        },
+        "emotion": {
+          "score": 4.0,
+          "why": "The tone is neutral and lacks excitement or enthusiasm that could make users feel excited about attending the live chat.",
+          "missing": "",
+          "improve": "Use words like 'exclusive', 'unmissable' to evoke emotion."
+        },
+        "urgency": {
+          "score": 3.0,
+          "why": "There's no sense of time pressure or immediate action required; it just states that the show is happening now.",
+          "missing": "",
+          "improve": "Add a deadline or mention how long the live chat will be available."
+        },
+        "cta": {
+          "score": 5.0,
+          "why": "The call to action (CTA) 'Join Live Chat' is clear and concise.",
+          "missing": "",
+          "improve": ""
+        },
+        "clarity": {
+          "score": 6.0,
+          "why": "The message is straightforward and easy to understand.",
+          "missing": "",
+          "improve": ""
+        }
+      },
+      "breakdown": {
+        "Curiosity Score": 5.0,
+        "Emotion Score": 4.0,
+        "Urgency Score": 3.0,
+        "CTA Score": 5.0,
+        "Clarity Score": 6.0
+      },
+      "notification_type": "Curiosity Driven",
+      "strengths": [
+        "The notification mentions a specific show which could be appealing to fans of that artist or series."
+      ],
+      "weaknesses": [
+        "Lacks excitement and emotional appeal. The CTA could benefit from more emphasis."
+      ],
+      "improvements": [
+        "Add more details about the show, such as its popularity or unique aspects.",
+        "Use stronger language in the CTA like 'Join Live Chat Now!' to increase urgency."
+      ],
+      "fixes": [
+        {
+          "issue": "",
+          "impact": "",
+          "fix": ""
+        }
+      ],
+      "improved_version": {
+        "title": "Don't Miss Dhurandhar Sniper - Live with the Cast & Crew!",
+        "body": "Dhurandhar Sniper is LIVE! Chat directly with the cast and crew. Don't miss this exclusive opportunity to ask your burni",
+        "cta": "Join Live Chat Now!"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-06-03T12:02:26.284815",
+    "input_copy": "Dhurandhar Sniper: Action Unleashed!\nGet First Look at Dhurandhar Sniper - Crime Thriller! StartNow\nWatch Now",
+    "review": {
+      "overall_score": 4.2,
+      "predicted_ctr": 0.9,
+      "performance_band": "Average",
+      "confidence": "High",
+      "comparison": "-22% Below Average",
+      "dimensions": {
+        "curiosity": {
+          "score": 5.0,
+          "why": "The title 'Dhurandhar Sniper: Action Unleashed!' is intriguing and hints at a thrilling crime thriller movie.",
+          "missing": "",
+          "improve": ""
+        },
+        "emotion": {
+          "score": 4.0,
+          "why": "The notification does not evoke strong emotions but rather presents factual information about the movie's release.",
+          "missing": "",
+          "improve": "Add emotional hooks like 'Get ready to be on the edge of your seat!' or 'Experience the adrenaline rush of Dhurandhar Sniper!'"
+        },
+        "urgency": {
+          "score": 2.0,
+          "why": "The notification does not specify a time-sensitive release date or offer exclusive content that would create urgency.",
+          "missing": "",
+          "improve": "Specify the exact release date and mention any exclusive features like early access to trailers or behind-the-scenes footage."
+        },
+        "cta": {
+          "score": 4.0,
+          "why": "The CTA 'Watch Now' is straightforward but lacks additional incentives such as discounts or special offers that could increase click-through rate.",
+          "missing": "",
+          "improve": "Offer a discount code for first-time viewers or mention exclusive content available only through this notification."
+        },
+        "clarity": {
+          "score": 6.0,
+          "why": "The message is clear about the movie's title, genre, and action of 'Action Unleashed!', but could benefit from more details on the release date or exclusive content.",
+          "missing": "",
+          "improve": "Specify a clear call-to-action like 'Watch Dhurandhar Sniper Now' with a link to the movie page."
+        }
+      },
+      "breakdown": {
+        "Curiosity Score": 5.0,
+        "Emotion Score": 4.0,
+        "Urgency Score": 2.0,
+        "CTA Score": 4.0,
+        "Clarity Score": 6.0
+      },
+      "notification_type": "Curiosity Driven",
+      "strengths": [
+        "Intriguing title",
+        "Simple and clear CTA"
+      ],
+      "weaknesses": [
+        "Lacks specific timing information",
+        "Does not evoke strong emotions"
+      ],
+      "improvements": [
+        "Specify a clear call-to-action with a link to the movie page.",
+        "Offer additional incentives like discounts or exclusive content for first-time viewers."
+      ],
+      "fixes": [
+        {
+          "issue": "Lack of specific timing information about release date or exclusive features",
+          "impact": "Reduces urgency and clarity of notification",
+          "fix": "Specify an exact release date and mention any exclusive content available only through this notification."
+        }
+      ],
+      "improved_version": {
+        "title": "Dhurandhar Sniper: Action Unleashed! - Exclusive Release Now",
+        "body": "Get ready to be on the edge of your seat with Dhurandhar Sniper, a crime thriller action movie. Watch it now and get exc",
+        "cta": "Watch Dhurandhar Sniper Now"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-06-03T12:32:58.820151",
+    "input_copy": "Title: Dhurandhar Sniper: Action Unleashed! - Exclusive Release Now\nBody: Get ready to be on the edge of your seat with Dhurandhar Sniper, a crime thriller action movie. Watch it now and get exc\nCTA: Watch Dhurandhar Sniper Now",
+    "review": {
+      "overall_score": 3.8,
+      "predicted_ctr": 0.8,
+      "performance_band": "Average",
+      "confidence": "Medium",
+      "comparison": "-30% Below Average",
+      "dimensions": {
+        "curiosity": {
+          "score": 3.0,
+          "why": "Rule-based fallback score.",
+          "missing": "Add stronger hooks and clearer action.",
+          "improve": "Increase curiosity, urgency, and CTA clarity."
+        },
+        "emotion": {
+          "score": 3.0,
+          "why": "Rule-based fallback score.",
+          "missing": "Add stronger hooks and clearer action.",
+          "improve": "Increase curiosity, urgency, and CTA clarity."
+        },
+        "urgency": {
+          "score": 3.6,
+          "why": "Rule-based fallback score.",
+          "missing": "Add stronger hooks and clearer action.",
+          "improve": "Increase curiosity, urgency, and CTA clarity."
+        },
+        "cta": {
+          "score": 4.7,
+          "why": "Rule-based fallback score.",
+          "missing": "Add stronger hooks and clearer action.",
+          "improve": "Increase curiosity, urgency, and CTA clarity."
+        },
+        "clarity": {
+          "score": 5.5,
+          "why": "Rule-based fallback score.",
+          "missing": "Add stronger hooks and clearer action.",
+          "improve": "Increase curiosity, urgency, and CTA clarity."
+        }
+      },
+      "breakdown": {
+        "Curiosity Score": 3.0,
+        "Emotion Score": 3.0,
+        "Urgency Score": 3.6,
+        "CTA Score": 4.7,
+        "Clarity Score": 5.5
+      },
+      "notification_type": "Curiosity Driven",
+      "strengths": [
+        "Readable structure"
+      ],
+      "weaknesses": [
+        "Needs stronger hook and urgency"
+      ],
+      "improvements": [
+        "Add curiosity opener",
+        "Strengthen CTA",
+        "Add time sensitivity"
+      ],
+      "fixes": [
+        {
+          "issue": "Weak urgency",
+          "impact": "Users may delay opening.",
+          "fix": "Add now/tonight/limited wording."
+        }
+      ],
+      "improved_version": {
+        "title": "Dhurandhar Sniper: Action Unleashed! - Exclusive Release Now",
+        "body": "Get ready to be on the edge of your seat with Dhurandhar Sniper, a crime thriller action movie. Watch it now and get exc",
+        "cta": "Watch Dhurandhar Sniper Now"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-06-03T12:35:41.710112",
+    "input_copy": "Dhurandhar Sniper: Action Unleashed! - Exclusive Release Now\nGet ready to be on the edge of your seat with Dhurandhar Sniper, a crime thriller action movie. Watch it now and get exc\nWatch Dhurandhar Sniper Now",
+    "review": {
+      "overall_score": 3.7,
+      "predicted_ctr": 0.8,
+      "performance_band": "Average",
+      "confidence": "Medium",
+      "comparison": "-30% Below Average",
+      "dimensions": {
+        "curiosity": {
+          "score": 3.0,
+          "why": "Rule-based fallback score.",
+          "missing": "Add stronger hooks and clearer action.",
+          "improve": "Increase curiosity, urgency, and CTA clarity."
+        },
+        "emotion": {
+          "score": 3.0,
+          "why": "Rule-based fallback score.",
+          "missing": "Add stronger hooks and clearer action.",
+          "improve": "Increase curiosity, urgency, and CTA clarity."
+        },
+        "urgency": {
+          "score": 3.6,
+          "why": "Rule-based fallback score.",
+          "missing": "Add stronger hooks and clearer action.",
+          "improve": "Increase curiosity, urgency, and CTA clarity."
+        },
+        "cta": {
+          "score": 4.7,
+          "why": "Rule-based fallback score.",
+          "missing": "Add stronger hooks and clearer action.",
+          "improve": "Increase curiosity, urgency, and CTA clarity."
+        },
+        "clarity": {
+          "score": 5.0,
+          "why": "Rule-based fallback score.",
+          "missing": "Add stronger hooks and clearer action.",
+          "improve": "Increase curiosity, urgency, and CTA clarity."
+        }
+      },
+      "breakdown": {
+        "Curiosity Score": 3.0,
+        "Emotion Score": 3.0,
+        "Urgency Score": 3.6,
+        "CTA Score": 4.7,
+        "Clarity Score": 5.0
+      },
+      "notification_type": "Curiosity Driven",
+      "strengths": [
+        "Readable structure"
+      ],
+      "weaknesses": [
+        "Needs stronger hook and urgency"
+      ],
+      "improvements": [
+        "Add curiosity opener",
+        "Strengthen CTA",
+        "Add time sensitivity"
+      ],
+      "fixes": [
+        {
+          "issue": "Weak urgency",
+          "impact": "Users may delay opening.",
+          "fix": "Add now/tonight/limited wording."
+        }
+      ],
+      "improved_version": {
+        "title": "",
+        "body": "Dhurandhar Sniper: Action Unleashed! - Exclusive Release Now\nGet ready to be on the edge of your seat with Dhurandhar Sniper, a crime thriller action movie. Watch it now and get exc\nWatch Dhurandhar Sniper Now",
+        "cta": ""
+      }
+    }
+  },
+  {
+    "timestamp": "2026-06-03T12:37:08.961384",
+    "input_copy": "Dhurandhar Sniper: Action Unleashed! - Exclusive Release Now\nGet ready to be on the edge of your seat with Dhurandhar Sniper, a crime thriller action movie. Watch it now and get exc\nWatch Dhurandhar Sniper Now",
+    "review": {
+      "overall_score": 3.5,
+      "predicted_ctr": 0.7,
+      "performance_band": "Poor",
+      "confidence": "High",
+      "comparison": "-39% Below Average",
+      "dimensions": {
+        "curiosity": {
+          "score": 3.0,
+          "why": "The title 'Dhurandhar Sniper: Action Unleashed!' is intriguing but lacks specific details about the movie that would make it stand out from other crime thriller movies.",
+          "missing": "",
+          "improve": "Provide more details such as the main characters or a brief plot summary."
+        },
+        "emotion": {
+          "score": 4.0,
+          "why": "The notification aims to evoke excitement and suspense, which is effective but could be stronger with specific examples of thrilling scenes or character moments.",
+          "missing": "",
+          "improve": "Include quotes from actors or directors describing the movie's intensity or impact."
+        },
+        "urgency": {
+          "score": 2.0,
+          "why": "The message does not specify a time limit for watching the movie, which could make it less urgent and engaging.",
+          "missing": "Specify that the release is limited-time only (e.g., 'Limited Time Only Release!')",
+          "improve": ""
+        },
+        "cta": {
+          "score": 4.0,
+          "why": "The call to action is clear and direct ('Watch Dhurandhar Sniper Now'), but could be more compelling with a sense of exclusivity or urgency.",
+          "missing": "",
+          "improve": "Offer an exclusive discount for immediate viewers or mention the movie's popularity among critics."
+        },
+        "clarity": {
+          "score": 5.0,
+          "why": "The message is clear and concise about what it offers (a crime thriller action movie), but could benefit from a more engaging headline.",
+          "missing": "",
+          "improve": ""
+        }
+      },
+      "breakdown": {
+        "Curiosity Score": 3.0,
+        "Emotion Score": 4.0,
+        "Urgency Score": 2.0,
+        "CTA Score": 4.0,
+        "Clarity Score": 5.0
+      },
+      "notification_type": "Emotion Driven",
+      "strengths": [
+        "Clear call to action",
+        "Brief and to the point"
+      ],
+      "weaknesses": [
+        "Lacks specific details about the movie",
+        "Could use stronger emotional appeal"
+      ],
+      "improvements": [
+        "Provide more details about the movie's plot or characters",
+        "Include quotes from cast or crew describing the film's intensity"
+      ],
+      "fixes": [
+        {
+          "issue": "Lack of exclusivity in CTA",
+          "impact": "Potential loss of immediate viewership due to lack of urgency",
+          "fix": "Specify that it is a limited-time release and offer an exclusive discount for early viewers."
+        }
+      ],
+      "improved_version": {
+        "title": "Dhurandhar Sniper: Action Unleashed! - Exclusive Release Now",
+        "body": "Get ready to be on the edge of your seat with Dhurandhar Sniper, a crime thriller action movie. Watch it now and get exc",
+        "cta": "Watch Dhurandhar Sniper Now"
+      }
+    }
+  }
+]

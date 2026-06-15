@@ -1,0 +1,67 @@
+[
+  {
+    "id": "54fbf4a2-205f-4d9d-9375-44e63c131054",
+    "show_name": "Fake Wife",
+    "genre": "Revenge",
+    "description": "",
+    "created_at": "2026-06-02T14:49:09.264858",
+    "updated_at": "2026-06-02T14:49:24.954723",
+    "templates": [
+      {
+        "id": "76ed7d2a-9507-4a43-a24b-649bf3c55c90",
+        "show_name": "Fake Wife",
+        "notification_title": "@FakeWife 18-25 Secrets Revealed \ud83d\udcac",
+        "notification_body": "Exclusive insights you won't find anywhere else \ud83d\udcda",
+        "cta_button": "Read More \ud83d\udc40",
+        "category": "Curiosity",
+        "created_date": "2026-06-02T14:49:12.783430",
+        "source": "Generated",
+        "tags": [
+          "curiosity",
+          "push",
+          "kuku"
+        ]
+      },
+      {
+        "id": "52b6d773-3fde-43be-9c09-d013f8560196",
+        "show_name": "Fake Wife",
+        "notification_title": "\ud83d\udd25 Fake Wife: Revenge Unleashed! \ud83d\udca5",
+        "notification_body": "Episode starts now. Watch it before it's too late \ud83d\udd52",
+        "cta_button": "Watch Now \ud83d\udd16",
+        "category": "FOMO",
+        "created_date": "2026-06-02T14:49:24.954723",
+        "source": "Generated",
+        "tags": [
+          "fomo",
+          "push",
+          "kuku"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "63f99223-f5b2-46cd-be0c-a4816d95cddf",
+    "show_name": "Fake Wife 2",
+    "genre": "Revenge",
+    "description": "",
+    "created_at": "2026-06-02T14:58:15.848941",
+    "updated_at": "2026-06-02T14:58:20.323223",
+    "templates": [
+      {
+        "id": "c29da00b-bd0f-45d7-9af2-a500799d8725",
+        "show_name": "Fake Wife",
+        "notification_title": "Fake Wife: A Must-See for 18-25s!",
+        "notification_body": "Join the fun and get swept up in Fake Wife's revenge comedy. \ud83c\udfad\ud83d\udc83",
+        "cta_button": "Watch Now",
+        "category": "Emotional",
+        "created_date": "2026-06-02T14:58:20.323223",
+        "source": "Generated",
+        "tags": [
+          "emotional",
+          "push",
+          "kuku"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,260 @@
+[
+  {
+    "timestamp": "2026-06-02T14:10:39.528890",
+    "show_name": "Fake Wife",
+    "genre": "Revenge",
+    "goal": "Increase episode starts",
+    "audience": "18-25",
+    "custom_prompt": "Generate notifications such that it should be catchy to the user and when he sees he should open the notification and start seeing the show",
+    "output": "Could not connect to Ollama.\n\nPlease ensure Ollama is running and model is available:\n- `ollama pull qwen3:8b`\n- `ollama serve`\n\nError: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=120)"
+  },
+  {
+    "timestamp": "2026-06-02T14:30:50.931586",
+    "show_name": "Fake wife",
+    "genre": "Revenge",
+    "goal": "Increase episode starts",
+    "audience": "18-25",
+    "custom_prompt": "Make it very catchy",
+    "include_extras": false,
+    "output": "Fake Wife: Revenge Strikes Tonight! | Start Watching Now"
+  },
+  {
+    "timestamp": "2026-06-02T14:35:17.873260",
+    "show_name": "Fake Wife",
+    "genre": "Revenge",
+    "goal": "Increase episode starts",
+    "audience": "18-25",
+    "custom_prompt": "Makee it catchy ",
+    "output": "{\n  \"notifications\": [\n    {\n      \"title\": \"Watch Fake Wife's Epic Revenge Begins!\",\n      \"body\": \"New Episode - Secrets Unfolded\",\n      \"Cta Button\": \"Watch Now\"\n    },\n    {\n      \"title\": \"Intense Twist in Fake Wife: Stay Tuned!\",\n      \"body\": \"Episode Delivers Shocking Revelations\",\n      \"Cta Button\": \"Don't Miss Out!\"\n    },\n    {\n      \"title\": \"Fake Wife's Next Chapter - A Game Changer!\",\n      \"body\": \"Exclusive Episode - Revenge Takes Form\",\n      \"Cta Button\": \"Get Involved\"\n    }\n  ]\n}",
+    "notifications": [
+      {
+        "title": "Watch Fake Wife's Epic Revenge Begins!",
+        "body": "New Episode - Secrets Unfolded",
+        "cta_button": "Watch Now"
+      },
+      {
+        "title": "Intense Twist in Fake Wife: Stay Tuned!",
+        "body": "Episode Delivers Shocking Revelations",
+        "cta_button": "Don't Miss Out!"
+      },
+      {
+        "title": "Fake Wife's Next Chapter - A Game Changer!",
+        "body": "Exclusive Episode - Revenge Takes Form",
+        "cta_button": "Get Involved"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-06-02T14:37:03.628387",
+    "show_name": "Fake wife",
+    "genre": "Revenge",
+    "goal": "Increase episode starts",
+    "audience": "18-25",
+    "custom_prompt": "Make it catchy",
+    "output": "{\n  \"notifications\": [\n    {\n      \"title\": \"Get Your Revenge Fix!\",\n      \"body\": \"Unleash the Evil Inside with Fake Wife. Episode Starts Now.\",\n      \"Cta Button\": \"Watch Now\"\n    },\n    {\n      \"title\": \"Is Revenge Worth It?\",\n      \"body\": \"Fake Wife: Revenge Serves Up Drama & Desire. Watch Tonight.\",\n      \"Cta Button\": \"Start Watching\"\n    },\n    {\n      \"title\": \"Don't Miss Out!\",\n      \"body\": \"Fake Wife - The Must-See Show for Fans of Revenge Stories. Don't Let It Slip Away.\",\n      \"Cta Button\": \"Watch Now\"\n    }\n  ]\n}",
+    "notifications": [
+      {
+        "title": "Get Your Revenge Fix!",
+        "body": "Unleash the Evil Inside with Fake Wife. Episode Starts Now.",
+        "cta_button": "Watch Now"
+      },
+      {
+        "title": "Is Revenge Worth It?",
+        "body": "Fake Wife: Revenge Serves Up Drama & Desire. Watch Tonight.",
+        "cta_button": "Start Watching"
+      },
+      {
+        "title": "Don't Miss Out!",
+        "body": "Fake Wife - The Must-See Show for Fans of Revenge Stories. Don't Let It Slip Away.",
+        "cta_button": "Watch Now"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-06-02T14:44:54.170591",
+    "show_name": "Fake Wife",
+    "genre": "Revenge",
+    "goal": "Increase episode starts",
+    "audience": "18-25",
+    "custom_prompt": "Make it catchy and use emojis as well",
+    "notifications": [
+      {
+        "title": "\ud83d\udd25 Fake Wife - Revenge Comedy Starts Tonight!",
+        "body": "Don't miss out! \ud83d\udcc5",
+        "cta_button": "Watch Now >",
+        "category": "FOMO"
+      },
+      {
+        "title": "\ud83c\udf1f Fake Wife: The Ultimate Revenge Show \ud83c\udf1f",
+        "body": "\ud83d\udd25 Exclusive Content Coming Soon \ud83d\udd25",
+        "cta_button": "Subscribe for More >",
+        "category": "Curiosity"
+      },
+      {
+        "title": "\ud83d\udc95 Fake Wife - Your Secret to Happiness \ud83d\udc95",
+        "body": "Why wait? Watch now and find out! \ud83c\udf1f",
+        "cta_button": "Watch Episode Now >",
+        "category": "Emotional"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-06-02T14:48:51.214751",
+    "show_name": "Fake Wife",
+    "genre": "Revenge",
+    "goal": "Increase episode starts",
+    "audience": "18-25",
+    "custom_prompt": "Make it catchy and use emojis as well",
+    "notifications": [
+      {
+        "title": "\ud83d\udd25 Fake Wife: Revenge Unleashed! \ud83d\udca5",
+        "body": "Episode starts now. Watch it before it's too late \ud83d\udd52",
+        "cta_button": "Watch Now \ud83d\udd16",
+        "category": "FOMO"
+      },
+      {
+        "title": "@FakeWife 18-25 Secrets Revealed \ud83d\udcac",
+        "body": "Exclusive insights you won't find anywhere else \ud83d\udcda",
+        "cta_button": "Read More \ud83d\udc40",
+        "category": "Curiosity"
+      },
+      {
+        "title": "\ud83d\udc94 Fake Wife: The Emotional Ride Begins \ud83d\udc94",
+        "body": "Join us as we navigate the twists and turns \ud83c\udf1f",
+        "cta_button": "Subscribe Now \ud83e\udd1d",
+        "category": "Emotional"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-06-02T14:57:12.911384",
+    "show_name": "Fake Wife",
+    "genre": "Revenge",
+    "goal": "Increase CTR and show starting rate",
+    "audience": "18-25",
+    "custom_prompt": "It should by catchy and use emojis also.... Keep body a little short around 40 chars and body also under 80 char",
+    "notifications": [
+      {
+        "title": "Fake Wife: Revenge Comedy Starts Tonight!",
+        "body": "Watch Fake Wife now before it's too late! \ud83c\udfa5\u2728",
+        "cta_button": "Watch Now",
+        "category": "FOMO"
+      },
+      {
+        "title": "Fake Wife: The Ultimate Revenge Show!",
+        "body": "Get your kicks with Fake Wife - the ultimate revenge comedy. \ud83d\udd25\ud83d\udd25",
+        "cta_button": "Learn More",
+        "category": "Curiosity"
+      },
+      {
+        "title": "Fake Wife: A Must-See for 18-25s!",
+        "body": "Join the fun and get swept up in Fake Wife's revenge comedy. \ud83c\udfad\ud83d\udc83",
+        "cta_button": "Watch Now",
+        "category": "Emotional"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-06-02T15:07:44.582619",
+    "show_name": "Dhurandhar Sniper",
+    "genres": [
+      "Revenge",
+      "Comedy"
+    ],
+    "goal": "Increases CTR and episode starts",
+    "audience": "18-30",
+    "custom_prompt": "It should be catchy",
+    "notifications": [
+      {
+        "title": "Dhurandhar Sniper - Revenge Comedy",
+        "body": "Don't miss Dhurandhar Sniper! Action-packed revenge comedy starts soon.",
+        "cta_button": "Watch Now",
+        "category": "FOMO"
+      },
+      {
+        "title": "Join Dhurandhar Sniper",
+        "body": "Dhurandhar Sniper - 18-30 Comedy & Revenge. Don't miss out!",
+        "cta_button": "Subscribe",
+        "category": "Curiosity"
+      },
+      {
+        "title": "New Show: Dhurandhar Sniper",
+        "body": "Get ready for Dhurandhar Sniper - the new comedy sensation! Starts soon.",
+        "cta_button": "Learn More",
+        "category": "FOMO"
+      },
+      {
+        "title": "Dhurandhar Sniper - Comedy & Revenge",
+        "body": "Experience the thrill of Dhurandhar Sniper. Starts today!",
+        "cta_button": "Start Watching",
+        "category": "Curiosity"
+      },
+      {
+        "title": "Watch Dhurandhar Sniper Now",
+        "body": "Dhurandhar Sniper - 18-30 Comedy & Revenge. Action-packed starts soon.",
+        "cta_button": "Buy Ticket",
+        "category": "FOMO"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-06-02T15:14:42.097668",
+    "show_name": "Dhurandhar Sniper",
+    "genres": [
+      "Thriller"
+    ],
+    "goal": "Increase CTR and episode start rate",
+    "audience": "Hindi listeners, 18-25",
+    "custom_prompt": "It should be catchy",
+    "notifications": [
+      {
+        "title": "Dhurandhar Sniper - Thriller Action!",
+        "body": "Action-packed Dhurandhar Sniper for Hindi Lovers! Stream now.",
+        "cta_button": "Watch Now",
+        "category": "FOMO"
+      },
+      {
+        "title": "Dhurandhar Sniper - The Hunt Begins!",
+        "body": "Thriller starts here. Don't miss the Dhurandhar Sniper premiere.",
+        "cta_button": "Start Episode",
+        "category": "Curiosity"
+      },
+      {
+        "title": "Dhurandhar Sniper - Your Next Big Story?",
+        "body": "Join Dhurandhar Sniper for thrilling Hindi dramas. Don't miss out!",
+        "cta_button": "Subscribe Now",
+        "category": "FOMO"
+      },
+      {
+        "title": "Dhurandhar Sniper - The Ultimate Escape Plan!",
+        "body": "Escape to Thriller Land with Dhurandhar Sniper. Watch now.",
+        "cta_button": "Watch Episode",
+        "category": "Emotional"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-06-03T11:38:01.167681",
+    "show_name": "Dhurandhar Sniper",
+    "genres": [
+      "Crime"
+    ],
+    "goal": "Increase CTR and episode start rate",
+    "audience": "Hindi listeners, 18-25",
+    "custom_prompt": "for whatsappp",
+    "notifications": [
+      {
+        "title": "Dhurandhar Sniper: Action Unleashed!",
+        "body": "Get First Look at Dhurandhar Sniper - Crime Thriller! StartNow",
+        "cta_button": "Watch Now",
+        "category": "FOMO"
+      },
+      {
+        "title": "Dhurandhar Sniper: Join the Conversation!",
+        "body": "Engage with Dhurandhar Sniper's Cast & Crew - Live Chat. Don'tMiss",
+        "cta_button": "Chat Now",
+        "category": "Curiosity"
+      }
+    ]
+  }
+]
